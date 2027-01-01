@@ -51,7 +51,6 @@ const SearchInputForm = (RoutesMatched, setRoutesMatched) => {
         const response = await axios.get(`https://api.geoapify.com/v1/geocode/autocomplete?text=${query}&apiKey=${APIKEY}&limit=5&lang=en&filter=countrycode:in|rect:73.5,32.2,76.9,35.5`);
 
         if(response?.data){
-            console.log(response.data.features);
             setFoundLocations(response?.data?.features || []);
         } else {
             setFoundLocations([]);
