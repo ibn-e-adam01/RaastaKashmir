@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "loc_001",
+    "name": "Srinagar",
+    "district": "Srinagar",
+    "aliases": [
+      "Srinagar City"
+    ],
+    "category": "city",
+    "coordinates": null
+  },
+  {
+    "id": "loc_002",
+    "name": "Hazratbal",
+    "district": "Srinagar",
+    "aliases": [
+      "Hazrat Bal"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_003",
+    "name": "Lal Chowk",
+    "district": "Srinagar",
+    "aliases": [
+      "Lalchowk"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_004",
+    "name": "Soura",
+    "district": "Srinagar",
+    "aliases": [
+      "SKIMS Soura"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_005",
+    "name": "Nishat",
+    "district": "Srinagar",
+    "aliases": [
+      "Nishat Garden"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_006",
+    "name": "Dalgate",
+    "district": "Srinagar",
+    "aliases": [
+      "Dal Gate"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_007",
+    "name": "Batmaloo",
+    "district": "Srinagar",
+    "aliases": [
+      "Batmalu"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_008",
+    "name": "Pampore",
+    "district": "Pulwama",
+    "aliases": [
+      "Pampur"
+    ],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_009",
+    "name": "Awantipora",
+    "district": "Pulwama",
+    "aliases": [
+      "Awantipur"
+    ],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_010",
+    "name": "Pulwama",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_011",
+    "name": "Anantnag",
+    "district": "Anantnag",
+    "aliases": [
+      "Islamabad"
+    ],
+    "category": "city",
+    "coordinates": null
+  },
+  {
+    "id": "loc_012",
+    "name": "Pattan",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_013",
+    "name": "Baramulla",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_014",
+    "name": "Sopore",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_015",
+    "name": "Gulmarg",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_016",
+    "name": "Tangmarg",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_017",
+    "name": "Uri",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_018",
+    "name": "Boniyar",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_019",
+    "name": "Kreeri",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_020",
+    "name": "Watergam",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_021",
+    "name": "Rafiabad",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_022",
+    "name": "Kunzer",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_023",
+    "name": "Magam",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_024",
+    "name": "Budgam",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_025",
+    "name": "Chadoora",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_026",
+    "name": "Beerwah",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_027",
+    "name": "Khansahib",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_028",
+    "name": "Chrar-i-Sharief",
+    "district": "Budgam",
+    "aliases": [
+      "Charar Sharief",
+      "Chrar Sharif"
+    ],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_029",
+    "name": "Nagam",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_030",
+    "name": "Ompora",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_031",
+    "name": "Nowgam",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_032",
+    "name": "Pantha Chowk",
+    "district": "Srinagar",
+    "aliases": [
+      "Pantha Chowk"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_033",
+    "name": "Parimpora",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_034",
+    "name": "Bemina",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_035",
+    "name": "Hawal",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_036",
+    "name": "Rainawari",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_037",
+    "name": "Karan Nagar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_038",
+    "name": "Rajbagh",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_039",
+    "name": "Jawahar Nagar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_040",
+    "name": "Maisuma",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_041",
+    "name": "Nawakadal",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_042",
+    "name": "Nowhatta",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_043",
+    "name": "Eidgah",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_044",
+    "name": "Zadibal",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_045",
+    "name": "Chanapora",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_046",
+    "name": "Hyderpora",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_047",
+    "name": "Peerbagh",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_048",
+    "name": "Humhama",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_049",
+    "name": "Rawalpora",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_050",
+    "name": "Sanat Nagar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_051",
+    "name": "Bagh-e-Mehtab",
+    "district": "Srinagar",
+    "aliases": [
+      "Bagh Mehtab"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_052",
+    "name": "Nowgam Railway Station",
+    "district": "Srinagar",
+    "aliases": [
+      "Srinagar Railway Station"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_053",
+    "name": "Pantha Chowk Bus Stand",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_054",
+    "name": "Pampore Crossing",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_055",
+    "name": "Lethpora",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_056",
+    "name": "Gadakhud",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_057",
+    "name": "Tral",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_058",
+    "name": "Awantipora Railway Station",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_059",
+    "name": "Kakapora",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_060",
+    "name": "Rajpora",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_061",
+    "name": "Khrew",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_062",
+    "name": "Wuyan",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_063",
+    "name": "Sam noor",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_064",
+    "name": "Bijbehara",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_065",
+    "name": "Mattan",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_066",
+    "name": "Achabal",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_067",
+    "name": "Dooru",
+    "district": "Anantnag",
+    "aliases": [
+      "Doru"
+    ],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_068",
+    "name": "Verinag",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_069",
+    "name": "Kokernag",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_070",
+    "name": "Pahalgam",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_071",
+    "name": "Chandanwari",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_072",
+    "name": "Qazigund",
+    "district": "Kulgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_073",
+    "name": "Vessu",
+    "district": "Kulgam",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_074",
+    "name": "Kulgam",
+    "district": "Kulgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_075",
+    "name": "Devसर",
+    "district": "Kulgam",
+    "aliases": [
+      "Devsar"
+    ],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_076",
+    "name": "Damhal Hanjipora",
+    "district": "Kulgam",
+    "aliases": [
+      "DH Pora"
+    ],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_077",
+    "name": "Yaripora",
+    "district": "Kulgam",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_078",
+    "name": "Shopian",
+    "district": "Shopian",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_079",
+    "name": "Zainapora",
+    "district": "Shopian",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_080",
+    "name": "Keller",
+    "district": "Shopian",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_081",
+    "name": "Hirpora",
+    "district": "Shopian",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_082",
+    "name": "Pulwama Bus Stand",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_083",
+    "name": "Kralpora",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_084",
+    "name": "Kupwara",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_085",
+    "name": "Handwara",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_086",
+    "name": "Langate",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_087",
+    "name": "Lolab",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_088",
+    "name": "Sogam",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_089",
+    "name": "Kralgund",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_090",
+    "name": "Trehgam",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_091",
+    "name": "Drugmulla",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_092",
+    "name": "Machil",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_093",
+    "name": "Keran",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_094",
+    "name": "Tangdhar",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_095",
+    "name": "Karnah",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_096",
+    "name": "Bandipora",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_097",
+    "name": "Sumbal",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_098",
+    "name": "Hajin",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_099",
+    "name": "Ajas",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_100",
+    "name": "Gurez",
+    "district": "Bandipora",
+    "aliases": [
+      "Dawar"
+    ],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_101",
+    "name": "Tulail",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_102",
+    "name": "Sonawari",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "area",
+    "coordinates": null
+  },
+  {
+    "id": "loc_103",
+    "name": "Ganderbal",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_104",
+    "name": "Kangan",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_105",
+    "name": "Lar",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_106",
+    "name": "Manasbal",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_107",
+    "name": "Wangath",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_108",
+    "name": "Sonamarg",
+    "district": "Ganderbal",
+    "aliases": [
+      "Sonmarg"
+    ],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_109",
+    "name": "Doodhpathri",
+    "district": "Budgam",
+    "aliases": [
+      "Doodh Pathri"
+    ],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_110",
+    "name": "Yusmarg",
+    "district": "Budgam",
+    "aliases": [
+      "Yousmarg"
+    ],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_111",
+    "name": "Aharbal",
+    "district": "Kulgam",
+    "aliases": [
+      "Aharbal Waterfall"
+    ],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_112",
+    "name": "Daksum",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_113",
+    "name": "Lidderwat",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "tourist_destination",
+    "coordinates": null
+  },
+  {
+    "id": "loc_114",
+    "name": "Kheer Bhawani",
+    "district": "Ganderbal",
+    "aliases": [
+      "Tulmulla"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_115",
+    "name": "Zoji La",
+    "district": "Ganderbal",
+    "aliases": [
+      "Zojila"
+    ],
+    "category": "mountain_pass",
+    "coordinates": null
+  },
+  {
+    "id": "loc_116",
+    "name": "Srinagar Airport",
+    "district": "Budgam",
+    "aliases": [
+      "Sheikh ul Alam Airport"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_117",
+    "name": "Srinagar Railway Station",
+    "district": "Srinagar",
+    "aliases": [
+      "Nowgam Railway Station"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_118",
+    "name": "Srinagar Bus Stand",
+    "district": "Srinagar",
+    "aliases": [
+      "TRC Srinagar"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_119",
+    "name": "TRC Srinagar",
+    "district": "Srinagar",
+    "aliases": [
+      "Tourist Reception Centre"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_120",
+    "name": "Batwara",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_121",
+    "name": "Sonwar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_122",
+    "name": "Gupkar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_123",
+    "name": "Indra Nagar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_124",
+    "name": "Buchpora",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_125",
+    "name": "Zakura",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_126",
+    "name": "Evershine",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_127",
+    "name": "Harwan",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_128",
+    "name": "Tailbal",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_129",
+    "name": "Shalimar",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_130",
+    "name": "Brein",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_131",
+    "name": "Pandrathan",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_132",
+    "name": "Zewan",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_133",
+    "name": "Sempora",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_134",
+    "name": "Lasjan",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_135",
+    "name": "Nowgam Bypass",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_136",
+    "name": "Panjinara",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_137",
+    "name": "Qamarwari",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_138",
+    "name": "HMT",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_139",
+    "name": "Zainakote",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_140",
+    "name": "Bemina Crossing",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_141",
+    "name": "Parimpora Fruit Mandi",
+    "district": "Srinagar",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_142",
+    "name": "Srinagar Airport Road",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "road",
+    "coordinates": null
+  },
+  {
+    "id": "loc_143",
+    "name": "Pampore Bus Stand",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_144",
+    "name": "Awantipora Bus Stand",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_145",
+    "name": "Tral Bus Stand",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_146",
+    "name": "Anantnag Bus Stand",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_147",
+    "name": "Bijbehara Bus Stand",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_148",
+    "name": "Qazigund Bus Stand",
+    "district": "Kulgam",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_149",
+    "name": "Banihal",
+    "district": "Ramban",
+    "aliases": [],
+    "category": "town",
+    "coordinates": null
+  },
+  {
+    "id": "loc_150",
+    "name": "Jawahar Tunnel",
+    "district": "Anantnag",
+    "aliases": [
+      "Navyug Tunnel"
+    ],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_151",
+    "name": "Lower Munda",
+    "district": "Anantnag",
+    "aliases": [],
+    "category": "locality",
+    "coordinates": null
+  },
+  {
+    "id": "loc_152",
+    "name": "Pattan Crossing",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_153",
+    "name": "Sopore Bus Stand",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_154",
+    "name": "Baramulla Bus Stand",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_155",
+    "name": "Tangmarg Bus Stand",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_156",
+    "name": "Gulmarg Gondola",
+    "district": "Baramulla",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_157",
+    "name": "Magam Bus Stand",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_158",
+    "name": "Budgam Bus Stand",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_159",
+    "name": "Chadoora Bus Stand",
+    "district": "Budgam",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_160",
+    "name": "Ganderbal Bus Stand",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_161",
+    "name": "Kangan Bus Stand",
+    "district": "Ganderbal",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_162",
+    "name": "Bandipora Bus Stand",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_163",
+    "name": "Sumbal Bus Stand",
+    "district": "Bandipora",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_164",
+    "name": "Kupwara Bus Stand",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_165",
+    "name": "Handwara Bus Stand",
+    "district": "Kupwara",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_166",
+    "name": "Shopian Bus Stand",
+    "district": "Shopian",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_167",
+    "name": "Kulgam Bus Stand",
+    "district": "Kulgam",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_168",
+    "name": "Pulwama Crossing",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  },
+  {
+    "id": "loc_169",
+    "name": "Awantipora Crossing",
+    "district": "Pulwama",
+    "aliases": [],
+    "category": "landmark",
+    "coordinates": null
+  }
+]

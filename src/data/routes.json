@@ -1,0 +1,2698 @@
+{
+  "routes": [
+    {
+      "id": "RK001",
+      "from": "Srinagar",
+      "to": "Awantipora",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pampore Crossing",
+            "Awantipora"
+          ],
+          "time": "1 hr 20 min",
+          "fare": 70,
+          "routeId": "RK001-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora"
+          ],
+          "time": "55 min",
+          "fare": 90,
+          "routeId": "RK001-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Awantipora"
+          ],
+          "time": "45 min",
+          "fare": 110,
+          "routeId": "RK001-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK002",
+      "from": "Srinagar",
+      "to": "Pampore",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pantha Chowk",
+            "Pampore"
+          ],
+          "time": "40 min",
+          "fare": 25,
+          "routeId": "RK002-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pantha Chowk",
+            "Pampore"
+          ],
+          "time": "30 min",
+          "fare": 40,
+          "routeId": "RK002-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore"
+          ],
+          "time": "25 min",
+          "fare": 50,
+          "routeId": "RK002-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK003",
+      "from": "Srinagar",
+      "to": "Pulwama",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 80,
+          "routeId": "RK003-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 100,
+          "routeId": "RK003-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pulwama"
+          ],
+          "time": "55 min",
+          "fare": 120,
+          "routeId": "RK003-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK004",
+      "from": "Srinagar",
+      "to": "Anantnag",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Bijbehara",
+            "Anantnag"
+          ],
+          "time": "2 hr",
+          "fare": 120,
+          "routeId": "RK004-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Bijbehara",
+            "Anantnag"
+          ],
+          "time": "1 hr 35 min",
+          "fare": 150,
+          "routeId": "RK004-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Anantnag"
+          ],
+          "time": "1 hr 20 min",
+          "fare": 180,
+          "routeId": "RK004-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK005",
+      "from": "Srinagar",
+      "to": "Baramulla",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla"
+          ],
+          "time": "1 hr 50 min",
+          "fare": 90,
+          "routeId": "RK005-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla"
+          ],
+          "time": "1 hr 25 min",
+          "fare": 120,
+          "routeId": "RK005-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Baramulla"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 150,
+          "routeId": "RK005-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK006",
+      "from": "Srinagar",
+      "to": "Sopore",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Sopore"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 90,
+          "routeId": "RK006-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Sopore"
+          ],
+          "time": "1 hr 25 min",
+          "fare": 120,
+          "routeId": "RK006-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Sopore"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 150,
+          "routeId": "RK006-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK007",
+      "from": "Srinagar",
+      "to": "Pattan",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pattan"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 65,
+          "routeId": "RK007-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pattan"
+          ],
+          "time": "55 min",
+          "fare": 90,
+          "routeId": "RK007-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pattan"
+          ],
+          "time": "45 min",
+          "fare": 110,
+          "routeId": "RK007-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK008",
+      "from": "Srinagar",
+      "to": "Gulmarg",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Srinagar",
+            "Tangmarg",
+            "Gulmarg"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 120,
+          "routeId": "RK008-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Srinagar",
+            "Tangmarg",
+            "Gulmarg"
+          ],
+          "time": "1 hr 50 min",
+          "fare": 180,
+          "routeId": "RK008-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Srinagar",
+            "Gulmarg"
+          ],
+          "time": "1 hr 40 min",
+          "fare": 220,
+          "routeId": "RK008-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK009",
+      "from": "Awantipora",
+      "to": "Pampore",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Awantipora",
+            "Pampore"
+          ],
+          "time": "25 min",
+          "fare": 25,
+          "routeId": "RK009-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Awantipora",
+            "Pampore"
+          ],
+          "time": "20 min",
+          "fare": 35,
+          "routeId": "RK009-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Awantipora",
+            "Pampore"
+          ],
+          "time": "15 min",
+          "fare": 45,
+          "routeId": "RK009-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK010",
+      "from": "Awantipora",
+      "to": "Pulwama",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "25 min",
+          "fare": 20,
+          "routeId": "RK010-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "20 min",
+          "fare": 30,
+          "routeId": "RK010-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "15 min",
+          "fare": 40,
+          "routeId": "RK010-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK011",
+      "from": "Pampore",
+      "to": "Pulwama",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Pampore",
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "40 min",
+          "fare": 30,
+          "routeId": "RK011-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Pampore",
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "30 min",
+          "fare": 45,
+          "routeId": "RK011-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Pampore",
+            "Pulwama"
+          ],
+          "time": "25 min",
+          "fare": 55,
+          "routeId": "RK011-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK012",
+      "from": "Pulwama",
+      "to": "Anantnag",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Pulwama",
+            "Awantipora",
+            "Bijbehara",
+            "Anantnag"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 60,
+          "routeId": "RK012-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Pulwama",
+            "Bijbehara",
+            "Anantnag"
+          ],
+          "time": "50 min",
+          "fare": 80,
+          "routeId": "RK012-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Pulwama",
+            "Anantnag"
+          ],
+          "time": "40 min",
+          "fare": 100,
+          "routeId": "RK012-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK013",
+      "from": "Lal Chowk",
+      "to": "Hazratbal",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Khanyar",
+            "Nowhatta",
+            "Hawal",
+            "Hazratbal"
+          ],
+          "time": "48 min",
+          "fare": 15,
+          "routeId": "RK013-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Khanyar",
+            "Hawal",
+            "Hazratbal"
+          ],
+          "time": "35 min",
+          "fare": 25,
+          "routeId": "RK013-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Hazratbal"
+          ],
+          "time": "30 min",
+          "fare": 35,
+          "routeId": "RK013-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK014",
+      "from": "Lal Chowk",
+      "to": "Nishat",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Dalgate",
+            "Nishat"
+          ],
+          "time": "45 min",
+          "fare": 20,
+          "routeId": "RK014-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Dalgate",
+            "Nishat"
+          ],
+          "time": "30 min",
+          "fare": 30,
+          "routeId": "RK014-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Nishat"
+          ],
+          "time": "25 min",
+          "fare": 40,
+          "routeId": "RK014-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK015",
+      "from": "Batmaloo",
+      "to": "Soura",
+      "transportOptions": [
+        {
+          "transport": "Bus",
+          "stops": [
+            "Batmaloo",
+            "Hawal",
+            "Soura"
+          ],
+          "time": "50 min",
+          "fare": 20,
+          "routeId": "RK015-BUS"
+        },
+        {
+          "transport": "Sumo",
+          "stops": [
+            "Batmaloo",
+            "Hawal",
+            "Soura"
+          ],
+          "time": "35 min",
+          "fare": 30,
+          "routeId": "RK015-SUMO"
+        },
+        {
+          "transport": "Shared taxi",
+          "stops": [
+            "Batmaloo",
+            "Soura"
+          ],
+          "time": "30 min",
+          "fare": 40,
+          "routeId": "RK015-TAXI"
+        }
+      ]
+    },
+    {
+      "id": "RK016",
+      "from": "Srinagar",
+      "to": "Budgam",
+      "transportOptions": [
+        {
+          "routeId": "RK016-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Humhama",
+            "Budgam"
+          ],
+          "time": "1 hr",
+          "fare": 45
+        },
+        {
+          "routeId": "RK016-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Humhama",
+            "Budgam"
+          ],
+          "time": "1 hr",
+          "fare": 65
+        },
+        {
+          "routeId": "RK016-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Humhama",
+            "Budgam"
+          ],
+          "time": "1 hr",
+          "fare": 80
+        }
+      ]
+    },
+    {
+      "id": "RK017",
+      "from": "Srinagar",
+      "to": "Chadoora",
+      "transportOptions": [
+        {
+          "routeId": "RK017-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Budgam",
+            "Chadoora"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 55
+        },
+        {
+          "routeId": "RK017-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Budgam",
+            "Chadoora"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 75
+        },
+        {
+          "routeId": "RK017-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Budgam",
+            "Chadoora"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 90
+        }
+      ]
+    },
+    {
+      "id": "RK018",
+      "from": "Srinagar",
+      "to": "Ganderbal",
+      "transportOptions": [
+        {
+          "routeId": "RK018-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Hazratbal",
+            "Soura",
+            "Ganderbal"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 55
+        },
+        {
+          "routeId": "RK018-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Hazratbal",
+            "Soura",
+            "Ganderbal"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 80
+        },
+        {
+          "routeId": "RK018-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Hazratbal",
+            "Soura",
+            "Ganderbal"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 100
+        }
+      ]
+    },
+    {
+      "id": "RK019",
+      "from": "Srinagar",
+      "to": "Harwan",
+      "transportOptions": [
+        {
+          "routeId": "RK019-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Dalgate",
+            "Nishat",
+            "Harwan"
+          ],
+          "time": "55 min",
+          "fare": 35
+        },
+        {
+          "routeId": "RK019-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Dalgate",
+            "Nishat",
+            "Harwan"
+          ],
+          "time": "55 min",
+          "fare": 50
+        },
+        {
+          "routeId": "RK019-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Dalgate",
+            "Nishat",
+            "Harwan"
+          ],
+          "time": "55 min",
+          "fare": 65
+        }
+      ]
+    },
+    {
+      "id": "RK020",
+      "from": "Srinagar",
+      "to": "Tral",
+      "transportOptions": [
+        {
+          "routeId": "RK020-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Tral"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 85
+        },
+        {
+          "routeId": "RK020-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Tral"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 110
+        },
+        {
+          "routeId": "RK020-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Tral"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 130
+        }
+      ]
+    },
+    {
+      "id": "RK021",
+      "from": "Srinagar",
+      "to": "Shopian",
+      "transportOptions": [
+        {
+          "routeId": "RK021-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama",
+            "Shopian"
+          ],
+          "time": "2 hr",
+          "fare": 100
+        },
+        {
+          "routeId": "RK021-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama",
+            "Shopian"
+          ],
+          "time": "2 hr",
+          "fare": 130
+        },
+        {
+          "routeId": "RK021-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama",
+            "Shopian"
+          ],
+          "time": "2 hr",
+          "fare": 160
+        }
+      ]
+    },
+    {
+      "id": "RK022",
+      "from": "Srinagar",
+      "to": "Chrar-i-Sharief",
+      "transportOptions": [
+        {
+          "routeId": "RK022-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Budgam",
+            "Chrar-i-Sharief"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 80
+        },
+        {
+          "routeId": "RK022-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Budgam",
+            "Chrar-i-Sharief"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 110
+        },
+        {
+          "routeId": "RK022-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Hyderpora",
+            "Budgam",
+            "Chrar-i-Sharief"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 130
+        }
+      ]
+    },
+    {
+      "id": "RK023",
+      "from": "Srinagar",
+      "to": "Dooru",
+      "transportOptions": [
+        {
+          "routeId": "RK023-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Bijbehara",
+            "Dooru"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 130
+        },
+        {
+          "routeId": "RK023-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Bijbehara",
+            "Dooru"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 160
+        },
+        {
+          "routeId": "RK023-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Bijbehara",
+            "Dooru"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 190
+        }
+      ]
+    },
+    {
+      "id": "RK024",
+      "from": "Srinagar",
+      "to": "Bandipora",
+      "transportOptions": [
+        {
+          "routeId": "RK024-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Sopore",
+            "Bandipora"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 120
+        },
+        {
+          "routeId": "RK024-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Sopore",
+            "Bandipora"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 160
+        },
+        {
+          "routeId": "RK024-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Sopore",
+            "Bandipora"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 190
+        }
+      ]
+    },
+    {
+      "id": "RK025",
+      "from": "Srinagar",
+      "to": "Kupwara",
+      "transportOptions": [
+        {
+          "routeId": "RK025-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "3 hr",
+          "fare": 150
+        },
+        {
+          "routeId": "RK025-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "3 hr",
+          "fare": 190
+        },
+        {
+          "routeId": "RK025-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "3 hr",
+          "fare": 230
+        }
+      ]
+    },
+    {
+      "id": "RK026",
+      "from": "Srinagar",
+      "to": "Tangmarg",
+      "transportOptions": [
+        {
+          "routeId": "RK026-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla",
+            "Tangmarg"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 110
+        },
+        {
+          "routeId": "RK026-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla",
+            "Tangmarg"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 145
+        },
+        {
+          "routeId": "RK026-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pattan",
+            "Baramulla",
+            "Tangmarg"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 170
+        }
+      ]
+    },
+    {
+      "id": "RK027",
+      "from": "Srinagar",
+      "to": "Sonamarg",
+      "transportOptions": [
+        {
+          "routeId": "RK027-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Srinagar",
+            "Ganderbal",
+            "Kangan",
+            "Sonamarg"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 180
+        },
+        {
+          "routeId": "RK027-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Srinagar",
+            "Ganderbal",
+            "Kangan",
+            "Sonamarg"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 240
+        },
+        {
+          "routeId": "RK027-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Srinagar",
+            "Ganderbal",
+            "Kangan",
+            "Sonamarg"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 300
+        }
+      ]
+    },
+    {
+      "id": "RK028",
+      "from": "Srinagar",
+      "to": "Pahalgam",
+      "transportOptions": [
+        {
+          "routeId": "RK028-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Srinagar",
+            "Pampore",
+            "Anantnag",
+            "Pahalgam"
+          ],
+          "time": "2 hr 45 min",
+          "fare": 160
+        },
+        {
+          "routeId": "RK028-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Srinagar",
+            "Pampore",
+            "Anantnag",
+            "Pahalgam"
+          ],
+          "time": "2 hr 45 min",
+          "fare": 220
+        },
+        {
+          "routeId": "RK028-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Srinagar",
+            "Pampore",
+            "Anantnag",
+            "Pahalgam"
+          ],
+          "time": "2 hr 45 min",
+          "fare": 260
+        }
+      ]
+    },
+    {
+      "id": "RK029",
+      "from": "Srinagar",
+      "to": "Qazigund",
+      "transportOptions": [
+        {
+          "routeId": "RK029-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Anantnag",
+            "Qazigund"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 130
+        },
+        {
+          "routeId": "RK029-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Anantnag",
+            "Qazigund"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 170
+        },
+        {
+          "routeId": "RK029-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Anantnag",
+            "Qazigund"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 200
+        }
+      ]
+    },
+    {
+      "id": "RK030",
+      "from": "Srinagar",
+      "to": "Kulgam",
+      "transportOptions": [
+        {
+          "routeId": "RK030-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Anantnag",
+            "Kulgam"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 130
+        },
+        {
+          "routeId": "RK030-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Anantnag",
+            "Kulgam"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 170
+        },
+        {
+          "routeId": "RK030-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Anantnag",
+            "Kulgam"
+          ],
+          "time": "2 hr 30 min",
+          "fare": 200
+        }
+      ]
+    },
+    {
+      "id": "RK031",
+      "from": "Srinagar",
+      "to": "Kokernag",
+      "transportOptions": [
+        {
+          "routeId": "RK031-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Anantnag",
+            "Achabal",
+            "Kokernag"
+          ],
+          "time": "3 hr",
+          "fare": 160
+        },
+        {
+          "routeId": "RK031-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Anantnag",
+            "Achabal",
+            "Kokernag"
+          ],
+          "time": "3 hr",
+          "fare": 210
+        },
+        {
+          "routeId": "RK031-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Anantnag",
+            "Achabal",
+            "Kokernag"
+          ],
+          "time": "3 hr",
+          "fare": 250
+        }
+      ]
+    },
+    {
+      "id": "RK032",
+      "from": "Srinagar",
+      "to": "Verinag",
+      "transportOptions": [
+        {
+          "routeId": "RK032-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Anantnag",
+            "Dooru",
+            "Verinag"
+          ],
+          "time": "3 hr",
+          "fare": 160
+        },
+        {
+          "routeId": "RK032-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Anantnag",
+            "Dooru",
+            "Verinag"
+          ],
+          "time": "3 hr",
+          "fare": 210
+        },
+        {
+          "routeId": "RK032-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Anantnag",
+            "Dooru",
+            "Verinag"
+          ],
+          "time": "3 hr",
+          "fare": 250
+        }
+      ]
+    },
+    {
+      "id": "RK033",
+      "from": "Baramulla",
+      "to": "Tangmarg",
+      "transportOptions": [
+        {
+          "routeId": "RK033-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Watergam",
+            "Tangmarg"
+          ],
+          "time": "55 min",
+          "fare": 35
+        },
+        {
+          "routeId": "RK033-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Watergam",
+            "Tangmarg"
+          ],
+          "time": "55 min",
+          "fare": 50
+        },
+        {
+          "routeId": "RK033-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Watergam",
+            "Tangmarg"
+          ],
+          "time": "55 min",
+          "fare": 65
+        }
+      ]
+    },
+    {
+      "id": "RK034",
+      "from": "Tangmarg",
+      "to": "Gulmarg",
+      "transportOptions": [
+        {
+          "routeId": "RK034-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Tangmarg",
+            "Gulmarg"
+          ],
+          "time": "35 min",
+          "fare": 50
+        },
+        {
+          "routeId": "RK034-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Tangmarg",
+            "Gulmarg"
+          ],
+          "time": "35 min",
+          "fare": 80
+        },
+        {
+          "routeId": "RK034-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Tangmarg",
+            "Gulmarg"
+          ],
+          "time": "35 min",
+          "fare": 100
+        }
+      ]
+    },
+    {
+      "id": "RK035",
+      "from": "Baramulla",
+      "to": "Uri",
+      "transportOptions": [
+        {
+          "routeId": "RK035-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Boniyar",
+            "Uri"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 80
+        },
+        {
+          "routeId": "RK035-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Boniyar",
+            "Uri"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 110
+        },
+        {
+          "routeId": "RK035-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Boniyar",
+            "Uri"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 130
+        }
+      ]
+    },
+    {
+      "id": "RK036",
+      "from": "Baramulla",
+      "to": "Kupwara",
+      "transportOptions": [
+        {
+          "routeId": "RK036-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 90
+        },
+        {
+          "routeId": "RK036-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 120
+        },
+        {
+          "routeId": "RK036-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "1 hr 45 min",
+          "fare": 150
+        }
+      ]
+    },
+    {
+      "id": "RK037",
+      "from": "Baramulla",
+      "to": "Handwara",
+      "transportOptions": [
+        {
+          "routeId": "RK037-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Watergam",
+            "Handwara"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 55
+        },
+        {
+          "routeId": "RK037-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Watergam",
+            "Handwara"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 75
+        },
+        {
+          "routeId": "RK037-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Watergam",
+            "Handwara"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 90
+        }
+      ]
+    },
+    {
+      "id": "RK038",
+      "from": "Baramulla",
+      "to": "Bandipora",
+      "transportOptions": [
+        {
+          "routeId": "RK038-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Sopore",
+            "Bandipora"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 75
+        },
+        {
+          "routeId": "RK038-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Sopore",
+            "Bandipora"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 100
+        },
+        {
+          "routeId": "RK038-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Sopore",
+            "Bandipora"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 120
+        }
+      ]
+    },
+    {
+      "id": "RK039",
+      "from": "Sopore",
+      "to": "Bandipora",
+      "transportOptions": [
+        {
+          "routeId": "RK039-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Sopore",
+            "Sumbal",
+            "Bandipora"
+          ],
+          "time": "1 hr",
+          "fare": 45
+        },
+        {
+          "routeId": "RK039-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Sopore",
+            "Sumbal",
+            "Bandipora"
+          ],
+          "time": "1 hr",
+          "fare": 65
+        },
+        {
+          "routeId": "RK039-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Sopore",
+            "Sumbal",
+            "Bandipora"
+          ],
+          "time": "1 hr",
+          "fare": 80
+        }
+      ]
+    },
+    {
+      "id": "RK040",
+      "from": "Sopore",
+      "to": "Kupwara",
+      "transportOptions": [
+        {
+          "routeId": "RK040-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Sopore",
+            "Watergam",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 75
+        },
+        {
+          "routeId": "RK040-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Sopore",
+            "Watergam",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 100
+        },
+        {
+          "routeId": "RK040-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Sopore",
+            "Watergam",
+            "Handwara",
+            "Kupwara"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 120
+        }
+      ]
+    },
+    {
+      "id": "RK041",
+      "from": "Anantnag",
+      "to": "Qazigund",
+      "transportOptions": [
+        {
+          "routeId": "RK041-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Anantnag",
+            "Bijbehara",
+            "Qazigund"
+          ],
+          "time": "50 min",
+          "fare": 35
+        },
+        {
+          "routeId": "RK041-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Anantnag",
+            "Bijbehara",
+            "Qazigund"
+          ],
+          "time": "50 min",
+          "fare": 50
+        },
+        {
+          "routeId": "RK041-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Anantnag",
+            "Bijbehara",
+            "Qazigund"
+          ],
+          "time": "50 min",
+          "fare": 65
+        }
+      ]
+    },
+    {
+      "id": "RK042",
+      "from": "Anantnag",
+      "to": "Banihal",
+      "transportOptions": [
+        {
+          "routeId": "RK042-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Anantnag",
+            "Qazigund",
+            "Banihal"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 80
+        },
+        {
+          "routeId": "RK042-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Anantnag",
+            "Qazigund",
+            "Banihal"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 110
+        },
+        {
+          "routeId": "RK042-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Anantnag",
+            "Qazigund",
+            "Banihal"
+          ],
+          "time": "1 hr 30 min",
+          "fare": 140
+        }
+      ]
+    },
+    {
+      "id": "RK043",
+      "from": "Anantnag",
+      "to": "Verinag",
+      "transportOptions": [
+        {
+          "routeId": "RK043-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Anantnag",
+            "Dooru",
+            "Verinag"
+          ],
+          "time": "55 min",
+          "fare": 40
+        },
+        {
+          "routeId": "RK043-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Anantnag",
+            "Dooru",
+            "Verinag"
+          ],
+          "time": "55 min",
+          "fare": 55
+        },
+        {
+          "routeId": "RK043-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Anantnag",
+            "Dooru",
+            "Verinag"
+          ],
+          "time": "55 min",
+          "fare": 70
+        }
+      ]
+    },
+    {
+      "id": "RK044",
+      "from": "Anantnag",
+      "to": "Kulgam",
+      "transportOptions": [
+        {
+          "routeId": "RK044-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Anantnag",
+            "Kulgam"
+          ],
+          "time": "40 min",
+          "fare": 30
+        },
+        {
+          "routeId": "RK044-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Anantnag",
+            "Kulgam"
+          ],
+          "time": "40 min",
+          "fare": 45
+        },
+        {
+          "routeId": "RK044-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Anantnag",
+            "Kulgam"
+          ],
+          "time": "40 min",
+          "fare": 55
+        }
+      ]
+    },
+    {
+      "id": "RK045",
+      "from": "Anantnag",
+      "to": "Pahalgam",
+      "transportOptions": [
+        {
+          "routeId": "RK045-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Anantnag",
+            "Langanbal",
+            "Pahalgam"
+          ],
+          "time": "1 hr",
+          "fare": 60
+        },
+        {
+          "routeId": "RK045-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Anantnag",
+            "Langanbal",
+            "Pahalgam"
+          ],
+          "time": "1 hr",
+          "fare": 90
+        },
+        {
+          "routeId": "RK045-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Anantnag",
+            "Langanbal",
+            "Pahalgam"
+          ],
+          "time": "1 hr",
+          "fare": 120
+        }
+      ]
+    },
+    {
+      "id": "RK046",
+      "from": "Anantnag",
+      "to": "Pulwama",
+      "transportOptions": [
+        {
+          "routeId": "RK046-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Anantnag",
+            "Bijbehara",
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 65
+        },
+        {
+          "routeId": "RK046-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Anantnag",
+            "Bijbehara",
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 85
+        },
+        {
+          "routeId": "RK046-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Anantnag",
+            "Bijbehara",
+            "Awantipora",
+            "Pulwama"
+          ],
+          "time": "1 hr 15 min",
+          "fare": 105
+        }
+      ]
+    },
+    {
+      "id": "RK047",
+      "from": "Chrar-i-Sharief",
+      "to": "Pulwama",
+      "transportOptions": [
+        {
+          "routeId": "RK047-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Chrar-i-Sharief",
+            "Shopian",
+            "Pulwama"
+          ],
+          "time": "1 hr 20 min",
+          "fare": 65
+        },
+        {
+          "routeId": "RK047-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Chrar-i-Sharief",
+            "Shopian",
+            "Pulwama"
+          ],
+          "time": "1 hr 20 min",
+          "fare": 90
+        },
+        {
+          "routeId": "RK047-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Chrar-i-Sharief",
+            "Shopian",
+            "Pulwama"
+          ],
+          "time": "1 hr 20 min",
+          "fare": 110
+        }
+      ]
+    },
+    {
+      "id": "RK048",
+      "from": "Pulwama",
+      "to": "Shopian",
+      "transportOptions": [
+        {
+          "routeId": "RK048-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Pulwama",
+            "Rajpora",
+            "Shopian"
+          ],
+          "time": "55 min",
+          "fare": 40
+        },
+        {
+          "routeId": "RK048-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Pulwama",
+            "Rajpora",
+            "Shopian"
+          ],
+          "time": "55 min",
+          "fare": 55
+        },
+        {
+          "routeId": "RK048-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Pulwama",
+            "Rajpora",
+            "Shopian"
+          ],
+          "time": "55 min",
+          "fare": 70
+        }
+      ]
+    },
+    {
+      "id": "RK049",
+      "from": "Sopore",
+      "to": "Gurez",
+      "transportOptions": [
+        {
+          "routeId": "RK049-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Sopore",
+            "Bandipora",
+            "Razdan Pass",
+            "Gurez"
+          ],
+          "time": "4 hr 30 min",
+          "fare": 250
+        },
+        {
+          "routeId": "RK049-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Sopore",
+            "Bandipora",
+            "Razdan Pass",
+            "Gurez"
+          ],
+          "time": "4 hr 30 min",
+          "fare": 350
+        },
+        {
+          "routeId": "RK049-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Sopore",
+            "Bandipora",
+            "Razdan Pass",
+            "Gurez"
+          ],
+          "time": "4 hr 30 min",
+          "fare": 450
+        }
+      ]
+    },
+    {
+      "id": "RK050",
+      "from": "Baramulla",
+      "to": "Dangerpora",
+      "transportOptions": [
+        {
+          "routeId": "RK050-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Dangerpora"
+          ],
+          "time": "35 min",
+          "fare": 25
+        },
+        {
+          "routeId": "RK050-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Dangerpora"
+          ],
+          "time": "35 min",
+          "fare": 35
+        },
+        {
+          "routeId": "RK050-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Dangerpora"
+          ],
+          "time": "35 min",
+          "fare": 45
+        }
+      ]
+    },
+    {
+      "id": "RK051",
+      "from": "Baramulla",
+      "to": "Nambla",
+      "transportOptions": [
+        {
+          "routeId": "RK051-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Uri Road",
+            "Nambla"
+          ],
+          "time": "1 hr",
+          "fare": 40
+        },
+        {
+          "routeId": "RK051-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Uri Road",
+            "Nambla"
+          ],
+          "time": "1 hr",
+          "fare": 55
+        },
+        {
+          "routeId": "RK051-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Uri Road",
+            "Nambla"
+          ],
+          "time": "1 hr",
+          "fare": 70
+        }
+      ]
+    },
+    {
+      "id": "RK052",
+      "from": "Baramulla",
+      "to": "Safapora",
+      "transportOptions": [
+        {
+          "routeId": "RK052-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Baramulla",
+            "Sopore",
+            "Safapora"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 50
+        },
+        {
+          "routeId": "RK052-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Baramulla",
+            "Sopore",
+            "Safapora"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 70
+        },
+        {
+          "routeId": "RK052-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Baramulla",
+            "Sopore",
+            "Safapora"
+          ],
+          "time": "1 hr 10 min",
+          "fare": 85
+        }
+      ]
+    },
+    {
+      "id": "RK053",
+      "from": "Srinagar",
+      "to": "Railway Station (Nowgam)",
+      "transportOptions": [
+        {
+          "routeId": "RK053-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Jehangir Chowk",
+            "Nowgam"
+          ],
+          "time": "35 min",
+          "fare": 20
+        },
+        {
+          "routeId": "RK053-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Jehangir Chowk",
+            "Nowgam"
+          ],
+          "time": "35 min",
+          "fare": 30
+        },
+        {
+          "routeId": "RK053-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Jehangir Chowk",
+            "Nowgam"
+          ],
+          "time": "35 min",
+          "fare": 40
+        }
+      ]
+    },
+    {
+      "id": "RK054",
+      "from": "Srinagar",
+      "to": "Sangam",
+      "transportOptions": [
+        {
+          "routeId": "RK054-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Bijbehara",
+            "Sangam"
+          ],
+          "time": "2 hr 10 min",
+          "fare": 110
+        },
+        {
+          "routeId": "RK054-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Bijbehara",
+            "Sangam"
+          ],
+          "time": "2 hr 10 min",
+          "fare": 145
+        },
+        {
+          "routeId": "RK054-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Awantipora",
+            "Bijbehara",
+            "Sangam"
+          ],
+          "time": "2 hr 10 min",
+          "fare": 175
+        }
+      ]
+    },
+    {
+      "id": "RK055",
+      "from": "Srinagar",
+      "to": "Litter",
+      "transportOptions": [
+        {
+          "routeId": "RK055-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama",
+            "Litter"
+          ],
+          "time": "2 hr",
+          "fare": 95
+        },
+        {
+          "routeId": "RK055-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama",
+            "Litter"
+          ],
+          "time": "2 hr",
+          "fare": 125
+        },
+        {
+          "routeId": "RK055-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Lal Chowk",
+            "Pampore",
+            "Pulwama",
+            "Litter"
+          ],
+          "time": "2 hr",
+          "fare": 150
+        }
+      ]
+    },
+    {
+      "id": "RK056",
+      "from": "Srinagar",
+      "to": "Yousmarg",
+      "transportOptions": [
+        {
+          "routeId": "RK056-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Srinagar",
+            "Budgam",
+            "Charar-i-Sharief",
+            "Yousmarg"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 120
+        },
+        {
+          "routeId": "RK056-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Srinagar",
+            "Budgam",
+            "Charar-i-Sharief",
+            "Yousmarg"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 170
+        },
+        {
+          "routeId": "RK056-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Srinagar",
+            "Budgam",
+            "Charar-i-Sharief",
+            "Yousmarg"
+          ],
+          "time": "2 hr 15 min",
+          "fare": 220
+        }
+      ]
+    },
+    {
+      "id": "RK057",
+      "from": "Srinagar",
+      "to": "Doodhpathri",
+      "transportOptions": [
+        {
+          "routeId": "RK057-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Srinagar",
+            "Budgam",
+            "Khan Sahib",
+            "Doodhpathri"
+          ],
+          "time": "2 hr",
+          "fare": 110
+        },
+        {
+          "routeId": "RK057-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Srinagar",
+            "Budgam",
+            "Khan Sahib",
+            "Doodhpathri"
+          ],
+          "time": "2 hr",
+          "fare": 160
+        },
+        {
+          "routeId": "RK057-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Srinagar",
+            "Budgam",
+            "Khan Sahib",
+            "Doodhpathri"
+          ],
+          "time": "2 hr",
+          "fare": 200
+        }
+      ]
+    },
+    {
+      "id": "RK058",
+      "from": "Ganderbal",
+      "to": "Kangan",
+      "transportOptions": [
+        {
+          "routeId": "RK058-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Ganderbal",
+            "Wangath",
+            "Kangan"
+          ],
+          "time": "45 min",
+          "fare": 30
+        },
+        {
+          "routeId": "RK058-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Ganderbal",
+            "Wangath",
+            "Kangan"
+          ],
+          "time": "45 min",
+          "fare": 45
+        },
+        {
+          "routeId": "RK058-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Ganderbal",
+            "Wangath",
+            "Kangan"
+          ],
+          "time": "45 min",
+          "fare": 55
+        }
+      ]
+    },
+    {
+      "id": "RK059",
+      "from": "Kangan",
+      "to": "Sonamarg",
+      "transportOptions": [
+        {
+          "routeId": "RK059-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Kangan",
+            "Gagangir",
+            "Sonamarg"
+          ],
+          "time": "1 hr",
+          "fare": 60
+        },
+        {
+          "routeId": "RK059-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Kangan",
+            "Gagangir",
+            "Sonamarg"
+          ],
+          "time": "1 hr",
+          "fare": 90
+        },
+        {
+          "routeId": "RK059-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Kangan",
+            "Gagangir",
+            "Sonamarg"
+          ],
+          "time": "1 hr",
+          "fare": 120
+        }
+      ]
+    },
+    {
+      "id": "RK060",
+      "from": "Bandipora",
+      "to": "Hajin",
+      "transportOptions": [
+        {
+          "routeId": "RK060-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Bandipora",
+            "Sumbal",
+            "Hajin"
+          ],
+          "time": "45 min",
+          "fare": 30
+        },
+        {
+          "routeId": "RK060-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Bandipora",
+            "Sumbal",
+            "Hajin"
+          ],
+          "time": "45 min",
+          "fare": 45
+        },
+        {
+          "routeId": "RK060-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Bandipora",
+            "Sumbal",
+            "Hajin"
+          ],
+          "time": "45 min",
+          "fare": 55
+        }
+      ]
+    },
+    {
+      "id": "RK061",
+      "from": "Bandipora",
+      "to": "Gurez",
+      "transportOptions": [
+        {
+          "routeId": "RK061-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Bandipora",
+            "Razdan Pass",
+            "Gurez"
+          ],
+          "time": "3 hr 30 min",
+          "fare": 200
+        },
+        {
+          "routeId": "RK061-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Bandipora",
+            "Razdan Pass",
+            "Gurez"
+          ],
+          "time": "3 hr 30 min",
+          "fare": 280
+        },
+        {
+          "routeId": "RK061-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Bandipora",
+            "Razdan Pass",
+            "Gurez"
+          ],
+          "time": "3 hr 30 min",
+          "fare": 350
+        }
+      ]
+    },
+    {
+      "id": "RK062",
+      "from": "Kupwara",
+      "to": "Handwara",
+      "transportOptions": [
+        {
+          "routeId": "RK062-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Kupwara",
+            "Handwara"
+          ],
+          "time": "40 min",
+          "fare": 30
+        },
+        {
+          "routeId": "RK062-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Kupwara",
+            "Handwara"
+          ],
+          "time": "40 min",
+          "fare": 45
+        },
+        {
+          "routeId": "RK062-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Kupwara",
+            "Handwara"
+          ],
+          "time": "40 min",
+          "fare": 55
+        }
+      ]
+    },
+    {
+      "id": "RK063",
+      "from": "Kupwara",
+      "to": "Lolab",
+      "transportOptions": [
+        {
+          "routeId": "RK063-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Kupwara",
+            "Lolab"
+          ],
+          "time": "45 min",
+          "fare": 35
+        },
+        {
+          "routeId": "RK063-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Kupwara",
+            "Lolab"
+          ],
+          "time": "45 min",
+          "fare": 50
+        },
+        {
+          "routeId": "RK063-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Kupwara",
+            "Lolab"
+          ],
+          "time": "45 min",
+          "fare": 60
+        }
+      ]
+    },
+    {
+      "id": "RK064",
+      "from": "Kulgam",
+      "to": "D.H. Pora",
+      "transportOptions": [
+        {
+          "routeId": "RK064-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Kulgam",
+            "D.H. Pora"
+          ],
+          "time": "40 min",
+          "fare": 30
+        },
+        {
+          "routeId": "RK064-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Kulgam",
+            "D.H. Pora"
+          ],
+          "time": "40 min",
+          "fare": 45
+        },
+        {
+          "routeId": "RK064-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Kulgam",
+            "D.H. Pora"
+          ],
+          "time": "40 min",
+          "fare": 55
+        }
+      ]
+    },
+    {
+      "id": "RK065",
+      "from": "Shopian",
+      "to": "Heerpora",
+      "transportOptions": [
+        {
+          "routeId": "RK065-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Shopian",
+            "Heerpora"
+          ],
+          "time": "35 min",
+          "fare": 25
+        },
+        {
+          "routeId": "RK065-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Shopian",
+            "Heerpora"
+          ],
+          "time": "35 min",
+          "fare": 40
+        },
+        {
+          "routeId": "RK065-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Shopian",
+            "Heerpora"
+          ],
+          "time": "35 min",
+          "fare": 50
+        }
+      ]
+    },
+    {
+      "id": "RK066",
+      "from": "Tral",
+      "to": "Awantipora",
+      "transportOptions": [
+        {
+          "routeId": "RK066-BUS",
+          "transport": "Bus",
+          "stops": [
+            "Tral",
+            "Awantipora"
+          ],
+          "time": "35 min",
+          "fare": 25
+        },
+        {
+          "routeId": "RK066-SUMO",
+          "transport": "Sumo",
+          "stops": [
+            "Tral",
+            "Awantipora"
+          ],
+          "time": "35 min",
+          "fare": 40
+        },
+        {
+          "routeId": "RK066-TAXI",
+          "transport": "Shared taxi",
+          "stops": [
+            "Tral",
+            "Awantipora"
+          ],
+          "time": "35 min",
+          "fare": 50
+        }
+      ]
+    }
+  ]
+}
